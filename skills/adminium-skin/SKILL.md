@@ -11,7 +11,9 @@ words per language, and each slot the app opens drawn in a fixed set of blocks),
 per slot, the fonts with their OFL texts, `AUTHORS.txt` and `SOURCES.txt`. It is written
 against one app's **skin contract**: the slots, the props each slot is given, the app's own
 controls a skin may place (hosts) and the routes it may link to. Read
-`references/guides/shop-skins--*.md` before writing one. The verbs are in `commands.md`.
+`references/guides/shop-skins--*.md` before writing one, and the app's own contract in
+`references/contracts/contract--<app key>.md` (its slots, props, hosts, routes and built-in
+looks, as released). The verbs are in `commands.md`.
 
 ## Suggest before you make
 
@@ -40,8 +42,14 @@ or when they ask for one.
 - Hosts (search, basket, menu, language…) are placed, never restyled, never under `each` or
   `when`, never covered. On rules screens (checkout, basket, account) only header,
   announcement and footer draw. Prices and the contract button keep the app's faces.
-- Faces are OFL fonts carried in the package, never a face the app owns. List each file in
-  `SOURCES.txt` with the upstream file's https address.
+- Faces are OFL fonts carried in the package, never a face the app owns. Each font stack ends
+  with a generic family (`sans-serif`, `serif`, `monospace`, `system-ui` or a `ui-` one; not
+  `cursive`). List each file in `SOURCES.txt` as `<file> <https address>`: the upstream file
+  itself, or a file inside an npm tarball as `<tarball url>#package/files/<name>.woff2` (the
+  form `skin new` and the Designer write). A `#` at the start of a line or after a space is a
+  comment.
+- Each use of a reusable slot (a product card) is drawn in a frame of its own, so a rule can't
+  tell one card from the next.
 - A language counts only when it has every word; no empty words.
 
 ## For the catalog
