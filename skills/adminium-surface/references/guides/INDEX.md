@@ -8,16 +8,10 @@
 | `references/guides/building-a-side--the-folder.md` | The folder | 1269 |
 | `references/guides/building-a-side--the-look.md` | The look | 2448 |
 | `references/guides/building-a-side--the-two-sides-are-not-alike.md` | The two sides are not alike | 792 |
-| `references/guides/building-a-side--a-staff-side.md` | A staff side | 3836 |
-| `references/guides/building-a-side--a-staff-side--the-person-s-language-and-look.md` | A staff side — The person's language and look | 1833 |
-| `references/guides/building-a-side--a-staff-side--whether-a-rule-is-switched-on.md` | A staff side — Whether a rule is switched on | 1608 |
-| `references/guides/building-a-side--a-staff-side--the-copy-s-landing-pages.md` | A staff side — The copy's Landing pages | 3206 |
-| `references/guides/building-a-side--a-staff-side--its-place-in-the-dashboard.md` | A staff side — Its place in the dashboard | 3575 |
+| `references/guides/building-a-side--a-staff-side.md` | A staff side | 6033 |
 | `references/guides/building-a-side--a-customer-side.md` | A customer side | 5128 |
-| `references/guides/building-a-side--a-customer-side--which-customer-surface-it-is.md` | A customer side — Which customer surface it is | 6298 |
 | `references/guides/building-a-side--pages-and-their-addresses.md` | Pages and their addresses | 3134 |
 | `references/guides/building-a-side--every-copy-of-the-app.md` | Every copy of the app | 2535 |
-| `references/guides/building-a-side--showing-pages-in-a-customer-side.md` | Showing pages in a customer side | 4557 |
 | `references/guides/building-a-side--the-venue-s-clock-and-money.md` | The venue's clock and money | 769 |
 | `references/guides/building-a-side--looking-at-a-side-without-adminium.md` | Looking at a side without Adminium | 1224 |
 | `references/guides/building-a-side--what-a-served-screen-may-not-load.md` | What a served screen may not load | 783 |
@@ -68,7 +62,7 @@
 | `references/guides/identity-and-own-links--refusals.md` | Refusals | 1644 |
 | `references/guides/identity-and-own-links--upgrading.md` | Upgrading | 329 |
 | `references/guides/public-pictures--overview.md` | Pictures on public pages | 526 |
-| `references/guides/public-pictures--declaring-them.md` | Declaring them | 2152 |
+| `references/guides/public-pictures--declaring-them.md` | Declaring them | 2120 |
 | `references/guides/public-pictures--what-a-page-puts-in-img-src.md` | What a page puts in `<img src>` | 1475 |
 | `references/guides/public-pictures--when-a-picture-is-served.md` | When a picture is served | 1448 |
 | `references/guides/public-pictures--cleaned-once-and-kept.md` | Cleaned once, and kept | 1547 |
@@ -83,5 +77,15 @@
 | `references/guides/public-assets--when-an-asset-is-served.md` | When an asset is served | 790 |
 | `references/guides/public-assets--sizes.md` | Sizes | 709 |
 | `references/guides/public-assets--headers.md` | Headers | 1079 |
+| `references/guides/public-assets--cleaned-svg.md` | Cleaned SVG | 2573 |
+| `references/guides/guest-uploads--overview.md` | Guests' uploads | 564 |
+| `references/guides/guest-uploads--declaring-it.md` | Declaring it | 1710 |
+| `references/guides/guest-uploads--sending-the-file.md` | Sending the file | 2230 |
+| `references/guides/guest-uploads--when-a-file-is-refused.md` | When a file is refused | 1046 |
+| `references/guides/guest-uploads--tiff-and-svg.md` | TIFF and SVG | 629 |
+| `references/guides/guest-uploads--the-owner-s-limits.md` | The owner's limits | 1052 |
+| `references/guides/guest-uploads--related.md` | Related | 476 |
+| `references/guides/roles-and-staff-access--overview.md` | App roles and staff access | 346 |
+| `references/guides/roles-and-staff-access--who-may-open-an-app-s-staff-screens.md` | Who may open an app's staff screens | 848 |
 
 More: `references/guides/INDEX-2.md`
