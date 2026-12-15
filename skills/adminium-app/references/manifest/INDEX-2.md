@@ -22,7 +22,7 @@
 | `references/manifest/public-access--rows-visible-with-their-parent.md` | Public access — Rows visible with their parent | 2567 |
 | `references/manifest/public-access--a-create-with-its-child-rows.md` | Public access — A create with its child rows | 5159 |
 | `references/manifest/public-access--dry-runs-price-checks-and-retries.md` | Public access — Dry runs, price checks and retries | 1764 |
-| `references/manifest/public-access--a-person-found-by-address.md` | Public access — A person found by address | 2051 |
+| `references/manifest/public-access--a-person-found-by-address.md` | Public access — A person found by address | 2502 |
 | `references/manifest/public-access--a-consent-tick.md` | Public access — A consent tick | 5236 |
 | `references/manifest/public-access--a-box-for-texts.md` | Public access — A box for texts | 4158 |
 | `references/manifest/public-access--a-row-s-own-link.md` | Public access — A row's own link | 3677 |
@@ -54,8 +54,8 @@
 | `references/manifest/automations--a-row-a-step-makes.md` | Automations — A row a step makes | 3179 |
 | `references/manifest/sample-data.md` | Sample data | 975 |
 | `references/manifest/sample-data--sample-people.md` | Sample data — Sample people | 5060 |
-| `references/manifest/sample-data--sample-people-2.md` | Sample data — Sample people (part 2) | 7740 |
-| `references/manifest/sample-data--sample-people-3.md` | Sample data — Sample people (part 3) | 626 |
+| `references/manifest/sample-data--sample-people-2.md` | Sample data — Sample people (part 2) | 7569 |
+| `references/manifest/sample-data--sample-people-3.md` | Sample data — Sample people (part 3) | 1094 |
 | `references/manifest/seeds-and-widgets.md` | seeds and widgets | 2826 |
 | `references/manifest/a-self-made-app.md` | A self-made app | 669 |
 | `references/manifest/a-self-made-app--new-in-0-3-49.md` | A self-made app — New in 0.3.49 | 2847 |

@@ -22,7 +22,7 @@
 | `references/guides/building-a-side--the-venue-s-clock-and-money.md` | The venue's clock and money | 769 |
 | `references/guides/building-a-side--looking-at-a-side-without-adminium.md` | Looking at a side without Adminium | 1224 |
 | `references/guides/building-a-side--what-a-served-screen-may-not-load.md` | What a served screen may not load | 783 |
-| `references/guides/building-a-side--text-in-other-languages.md` | Text in other languages | 2306 |
+| `references/guides/building-a-side--text-in-other-languages.md` | Text in other languages | 2777 |
 | `references/guides/from-an-html-site--overview.md` | An HTML site as a working app | 1482 |
 | `references/guides/from-an-html-site--before-anything-the-licence-and-the-inventory.md` | Before anything: the licence and the inventory | 1664 |
 | `references/guides/from-an-html-site--the-feature-report-before-the-build.md` | The feature report, before the build | 6158 |
@@ -56,7 +56,7 @@
 | `references/guides/public-access--the-customer-domain.md` | The customer domain | 464 |
 | `references/guides/public-access--rate-limits.md` | Rate limits | 1102 |
 | `references/guides/identity-and-own-links--overview.md` | Guests, their details and their own links | 1192 |
-| `references/guides/identity-and-own-links--a-person-found-by-address.md` | A person found by address | 5924 |
+| `references/guides/identity-and-own-links--a-person-found-by-address.md` | A person found by address | 6502 |
 | `references/guides/identity-and-own-links--a-row-s-own-link.md` | A row's own link | 4207 |
 | `references/guides/identity-and-own-links--keeping-a-session.md` | Keeping a session | 2225 |
 | `references/guides/identity-and-own-links--sign-out-everywhere.md` | Sign out everywhere | 992 |

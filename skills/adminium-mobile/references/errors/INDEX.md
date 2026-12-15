@@ -6,7 +6,7 @@
 |---|---|---|
 | `references/errors/overview.md` | Error codes | 455 |
 | `references/errors/the-two-envelopes.md` | The two envelopes | 2266 |
-| `references/errors/public-api-codes.md` | Public API codes | 7721 |
+| `references/errors/public-api-codes.md` | Public API codes | 7786 |
 | `references/errors/public-api-codes-2.md` | Public API codes (part 2) | 342 |
 | `references/errors/public-api-codes--a-lost-race.md` | Public API codes — A lost race | 1481 |
 | `references/errors/public-api-codes--full-sold-out-no-room.md` | Public API codes — Full, sold out, no room | 1963 |
@@ -19,7 +19,7 @@
 | `references/errors/public-api-codes--no-email-can-go.md` | Public API codes — No email can go | 488 |
 | `references/errors/public-api-codes--a-typed-code.md` | Public API codes — A typed code | 512 |
 | `references/errors/public-api-codes--out-of-stock-and-a-refused-card.md` | Public API codes — Out of stock, and a refused card | 1500 |
-| `references/errors/how-a-desk-refusal-reaches-a-guest.md` | How a desk refusal reaches a guest | 2270 |
+| `references/errors/how-a-desk-refusal-reaches-a-guest.md` | How a desk refusal reaches a guest | 2488 |
 | `references/errors/staff-and-api-key-write-codes.md` | Staff and API-key write codes | 5832 |
 | `references/errors/staff-and-api-key-write-codes--a-refused-price.md` | Staff and API-key write codes — A refused price | 1581 |
 | `references/errors/staff-and-api-key-write-codes--a-refused-design.md` | Staff and API-key write codes — A refused design | 1691 |
@@ -29,7 +29,7 @@
 | `references/errors/staff-and-api-key-write-codes--states.md` | Staff and API-key write codes — States | 3297 |
 | `references/errors/staff-and-api-key-write-codes--a-ledger-s-refusal.md` | Staff and API-key write codes — A ledger's refusal | 2086 |
 | `references/errors/staff-and-api-key-write-codes--what-a-read-limit-leaves-out.md` | Staff and API-key write codes — What a read limit leaves out | 933 |
-| `references/errors/staff-and-api-key-write-codes--switched-off-by-the-server-s-operator.md` | Staff and API-key write codes — Switched off by the server's operator | 5684 |
+| `references/errors/staff-and-api-key-write-codes--switched-off-by-the-server-s-operator.md` | Staff and API-key write codes — Switched off by the server's operator | 5785 |
 | `references/errors/staff-and-api-key-write-codes--uploads-the-operator-checks.md` | Staff and API-key write codes — Uploads the operator checks | 1748 |
 | `references/errors/codes-met-outside-a-request--an-email-that-is-not-sent.md` | Codes met outside a request — An email that is not sent | 758 |
 | `references/errors/codes-met-outside-a-request--an-app-s-install-check.md` | Codes met outside a request — An app's install check | 3098 |

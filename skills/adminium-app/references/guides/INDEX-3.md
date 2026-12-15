@@ -47,15 +47,16 @@
 | `references/guides/guest-uploads--overview.md` | Guests' uploads | 564 |
 | `references/guides/guest-uploads--declaring-it.md` | Declaring it | 1710 |
 | `references/guides/guest-uploads--sending-the-file.md` | Sending the file | 2230 |
-| `references/guides/guest-uploads--when-a-file-is-refused.md` | When a file is refused | 1046 |
+| `references/guides/guest-uploads--when-a-file-is-refused.md` | When a file is refused | 1141 |
 | `references/guides/guest-uploads--tiff-and-svg.md` | TIFF and SVG | 629 |
 | `references/guides/guest-uploads--the-owner-s-limits.md` | The owner's limits | 1052 |
 | `references/guides/guest-uploads--related.md` | Related | 476 |
-| `references/guides/package-words--overview.md` | A package's words | 552 |
+| `references/guides/package-words--overview.md` | A package's words | 727 |
 | `references/guides/package-words--the-folder.md` | The folder | 1294 |
 | `references/guides/package-words--the-parts.md` | The parts | 1545 |
 | `references/guides/package-words--plural-forms.md` | Plural forms | 810 |
 | `references/guides/package-words--check-it.md` | Check it | 440 |
-| `references/guides/package-words--words-changed-on-a-server.md` | Words changed on a server | 1460 |
+| `references/guides/package-words--words-changed-on-a-server.md` | Words changed on a server | 1572 |
 | `references/guides/package-words--locked-words.md` | Locked words | 642 |
 | `references/guides/package-words--pull-the-words-people-changed.md` | Pull the words people changed | 636 |
+| `references/guides/package-words--accept-a-file-sent-back.md` | Accept a file sent back | 1204 |
