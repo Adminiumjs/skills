@@ -24,7 +24,7 @@
   column (`rules.staff`) of the row or of the table a foreign key of it names, a person named
   twice or both `by` and `notBy`, and a guard on a column Adminium decides (`copy`, `sequence`,
   `code`, `rollup`, `stamp`, `formula`, `format`, `lookup`, `perNight`), which no writer changes.
-  Studio checks that each column and link is there. An app may add it to a column of a part of an
+  Admin checks that each column and link is there. An app may add it to a column of a part of an
   add-on's [shape](https://docs.adminium.dev/reference/manifest/#tables-built-on-an-add-ons-shape).
 
 #### Files in a column
@@ -50,7 +50,14 @@ it says. See [Models, fonts and SVG pieces on public pages](https://docs.adminiu
 
 `accept` also takes `tiff` (Adminium 0.3.43): a TIFF is kept and handed back only as a download,
 never drawn on a page. `maxBytes` may say up to 100 MiB (104857600) from Adminium 0.3.43, 25 MiB
-before. The install's own `files.maxBytes` still holds every upload, and the owner may set it
+before.
+
+From Adminium 0.4.0-rc.16 `accept` also takes `m4a`, a phone's recording (`file.mediaKinds`), and
+`vtt`, a film's captions (WebVTT, known by its first word), and an MP4 is known by every brand a
+web encoder writes. A column whose `accept` names only `mp4`, `webm`, `mp3`, `m4a`, `wav` and
+`ogg` may say a `maxBytes` up to 2 GiB (2147483648, `file.mediaLarge`); every other column stays at
+100 MiB. The install's `files.allowedTypes` takes `m4a` and `vtt` by default, and an owner's saved
+list takes them where it took `mp3` and `text`. See [Media](https://docs.adminium.dev/reference/manifest/#media). The install's own `files.maxBytes` still holds every upload, and the owner may set it
 lower. A column may also say what a guest may upload into it (`upload`, below).
 
 - **The upload.** `POST /api/v1/files?connectionId=…&table=…&column=…&filename=…`, the body the file

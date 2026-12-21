@@ -4,77 +4,34 @@
 
 | Field | Required | Rule |
 |---|---|---|
+| `guardians` | no | On the entry a person signs in through: `{ "table", "guardian", "student", "state": { "column", "active", "ended", "invited"? }, "proofs": { "guardian", "student", "office" }, "ended"?, "endedBy"?, "minor"? }`, the link table that makes a person another's guardian. A link reaches only in its active state, not ended, with the guardian's proof and the student's or the office's. When the sign-in address of one of its people changes, the proofs made from the old address go, and an active link goes back to `invited` (from Adminium 0.4.0-rc.19; without it, the link ends). See [People of a school](https://docs.adminium.dev/guides/apps/school-people/#guardians). Needs Adminium 0.4.0-rc.17. |
+| `guardian` | no | `true`: a linked guardian reads the student's own rows here, read-only (`x-adminium-public-for`). `{ "writes": ["POST" and/or "PATCH"], "stamp", "only"? }`: they write for the student too, their own key in `stamp`. With `"only": true` those writes are the guardian's alone: the student reads the row and never makes them (a minor's purchase waits for a guardian's yes), and the entry takes no other write; needs Adminium 0.4.0-rc.19. Never with `holds`, `heldBy`, consent, `identity`, `children`, `uploads` and the other words that would make them the student. See [People of a school](https://docs.adminium.dev/guides/apps/school-people/#reading-and-writing-for-a-student). Needs Adminium 0.4.0-rc.17. |
+| `seats` | no | `{ "count", "open", "email", "person", "invited", "accepted", "removed", "invitesPerDay", "movesWithinDays" }` on a holders entry read through the buyer's purchase (`visibleWith`). See [People of a school](https://docs.adminium.dev/guides/apps/school-people/#seats). Needs Adminium 0.4.0-rc.17. |
+| `sessionCode` | no | `{ "table", "link", "column", "opened", "minutes" }`: a create taken only with the open code of the session its `link` names, sent in `x-adminium-code`. See [People of a school](https://docs.adminium.dev/guides/apps/school-people/#a-session-code). Needs Adminium 0.4.0-rc.17. |
+| `calendar` | no | On the entry a person signs in through: `{ "table", "through", "title", "starts", "ends", "location"?, "name"? }`, the person's own calendar feed. See [People of a school](https://docs.adminium.dev/guides/apps/school-people/#a-persons-own-calendar). Needs Adminium 0.4.0-rc.17. |
+| `rank` | no | `{ "orderBy", "where"? }`: a create also answers where the new row stands, as the number of rows ordered by `orderBy` at or before it. `where` is `{ "column", "eq" }`. Needs `POST`. |
+| `humanCheck` | no | `true`: the browser solves a small proof of work before a create or a claim is taken. Only on an entry that creates or claims. |
+| `anonymous` | no | Limits on a create nobody signed in for. See [Limits on a stranger's create](https://docs.adminium.dev/reference/manifest/#limits-on-a-strangers-create). |
+| `requireSetting` | no | Up to 4 `{ "table", "column", "when"?, "in"? }`, each a bool of the settings table, or with `in` (1–8 values) an `enum` of it. While a bool is false, or the choice holds none of `in`, every write through the entry is refused. |
+| `requirePayments` | no | `on` or `off`: open only while the app takes payments online for the entry's table, or only while it does not; refused `PUBLIC_SWITCHED_OFF` otherwise. Only on a create of one of the app's payable tables. See below. Needs Adminium 0.3.62. |
+| `confirm` | no | An email Adminium sends when a guest creates a row; needs `POST`. See below. |
+| `children` | no | The rows a create carries with it, by child table, two levels at most. See [A create with its child rows](https://docs.adminium.dev/reference/manifest/#a-create-with-its-child-rows). |
+| `agrees` | no | 1–8 checks the created row's own values must pass (guests no more than a room sleeps). See [A create with its child rows](https://docs.adminium.dev/reference/manifest/#a-create-with-its-child-rows). |
+| `dryRun` | no | `true`: the create or change may be tried without writing, to see every figure Adminium would work out. See [Dry runs, price checks and retries](https://docs.adminium.dev/reference/manifest/#dry-runs-price-checks-and-retries). |
+| `expect` | no | A money column Adminium works out, which the write may send its expected value for; a different figure writes nothing. |
+| `clientKey` | no | A column holding a key the browser mints, so a retried create lands on the same row. |
 | `identity` | no | On a create, the person it is made for, found or made by the address typed. See [A person found by address](https://docs.adminium.dev/reference/manifest/#a-person-found-by-address). |
 | `shareLink` | no | A share-code column: a create answers, once, the new row's own link. See [A row's own link](https://docs.adminium.dev/reference/manifest/#a-rows-own-link). |
 | `newLink` | no | `{ "column", "kind", "when"? }`: "Make a new link" for a signed-in person's row, or "Send it again" through a row's own link. See [A row's own link](https://docs.adminium.dev/reference/manifest/#a-rows-own-link). |
 | `forget` | no | On an identity entry: what "delete my details" empties. See [Delete my details](https://docs.adminium.dev/reference/manifest/#delete-my-details). |
+| `download` | no | `true` on an identity entry that signs people in by email: a signed-in person downloads their own data. See [Download my data](https://docs.adminium.dev/reference/manifest/#download-my-data). Needs Adminium 0.4.0-rc.17. |
 | `withhold` | no | Columns left out of a row for some readers. See [Withheld columns](https://docs.adminium.dev/reference/manifest/#withheld-columns). |
 | `limits` | no | Limits on a change a guest makes. See [Limits on a guest's change](https://docs.adminium.dev/reference/manifest/#limits-on-a-guests-change). |
 | `unlockBy` | no | Rows readable only with a code that unlocks them. See [Codes that unlock rows](https://docs.adminium.dev/reference/manifest/#codes-that-unlock-rows). |
 | `pictures` | no | 1–6 image columns any visitor may see (1–4 before Adminium 0.3.91). See [Pictures](https://docs.adminium.dev/reference/manifest/#pictures). |
 | `assets` | no | 1–8 file columns of product assets (models, fonts, SVG pieces) any visitor's browser may load. See [Assets](https://docs.adminium.dev/reference/manifest/#assets). Needs Adminium 0.3.43. |
+| `media` | no | 1–8 file columns of films, recordings and captions a page plays by a signed link: a signed-in person's on an entry with a claim, anyone's on one that only reads. See [Media](https://docs.adminium.dev/reference/manifest/#media). Needs Adminium 0.4.0-rc.16. |
 | `everySurface` | no | `true`: the entry answers on every [customer surface](https://docs.adminium.dev/guides/apps/building-a-side/#which-customer-surface-it-is) of the install, whatever its audience and on one switched off. For what a shop must keep reachable for everyone: its legal pages and the form to cancel a contract. |
 | `rule`, `showLeft`, `under` | no | On an `availability` entry: which limit it answers, whether it says what is left, and the column a page asks by. See [Availability](https://docs.adminium.dev/reference/manifest/#availability). |
 | `path` | no | A self-made app's only: the endpoint's own address (`/open_orders`) in place of the one Adminium names: `/`, a lower-case letter, then letters, digits and `_`. Needs Adminium 0.3.49. |
 | `pagination` | no | A self-made app's only: `{ "defaultLimit", "maxLimit", "order"? }`, 1–200 rows a page, the default no longer than the longest, and `order` as `column.asc` or `column.desc`. Needs Adminium 0.3.49. |
-| `rateLimit` | no | A self-made app's only: `{ "requests", "window" }`, 1–10,000 requests a guest may make per `1s`, `1m` or `1h`. Needs Adminium 0.3.49. |
-| `response` | no | A self-made app's only: `wrapped` (rows in `data`). An app's own key reads rows wrapped, so `array` and `single` are refused for an app's entries. Needs Adminium 0.3.49. |
-
-`writableValues` and `writableWhen` pin both ends of a change: `status` may become `cancelled`,
-and only while it is `booked`. `writableWhen` is part of the change itself, never of a read, so a
-finished visit still lists but cannot be moved; a change to a row in any other state answers as if
-the row were not there. An entry with `claimedBy` that changes an enum column must list its
-`writableValues`: permission to cancel is not permission to mark a visit seen.
-
-#### A value asked for with a choice
-
-One entry often carries two answers: a customer accepts a quote, typing a name, or declines it,
-typing none. `requires` would ask for the name on both. `requiresWhen` asks for it only with the
-choice it belongs to:
-
-```json
-{ "table": "quotes", "key": "quote", "methods": ["GET", "PATCH"],
-  "claim": { "by": "token", "column": "share_code", "own": true, "address": "sent_to_email" },
-  "select": ["number", "status", "valid_until", "total"],
-  "writable": ["status", "accepted_name"],
-  "writableValues": { "status": ["accepted", "declined"] },
-  "writableWhen": { "status": ["sent"] },
-  "requiresWhen": { "accepted_name": { "status": ["accepted"] } } }
-```
-
-- A write that sets `status` to `accepted` must fill `accepted_name`; without it the write is
-  refused `400` `PUBLIC_WRITE_REFUSED` with `{ column }`, as for `requires`.
-- A write that does not set `status` to `accepted` may not write `accepted_name` at all: a name
-  sent with a decline, or on its own, refuses the whole write. A declined quote never holds a name
-  a stranger typed. An empty value sent along is left out, and empties nothing.
-- Both columns are `writable`, the other column lists its values in `writableValues`, and each
-  value named is one of them. A column is in `requires` or in `requiresWhen`, not both.
-
-Hold the typed column to plain text as well: a column's own
-[`plainText`](https://docs.adminium.dev/reference/manifest/#column-rules) rule, or the entry's `limits.plainText`, keeps a name to a name (no
-link, no markup, no digits) and to its length. Needs Adminium 0.3.28.
-
-A `null` in `writableWhen` pins a value that may be written once: `"signed_name": [null]` takes a
-signature while the column is still empty, and never changes it after. The calendar words pin a
-date: a proposal still in date may be accepted (`"valid_until": "from-today"`), and one past it may
-ask for a new price (`"before-today"`). `"before-today"` takes a `date` column only, never a time,
-and the same entry may not write that date: a caller who could move it forward would put the row
-back in date on its old terms.
-
-A window lets a change wait for its time: `"starts_at": { "within": 60 }` takes a check-in up to an
-hour before the visit, or any time after it. A change asked for earlier is refused `409`
-`PUBLIC_TOO_EARLY`, and the reply's `params` carry `at`, the row's time, and `from`, when the window
-opens, both as instants — even when `select` leaves the column out; naming the window agrees to
-that. The refusal is said only for a row the caller's own read reaches, with every other state in
-`writableWhen` met; any other miss answers as if the row were not there.
-
-`confirm` takes `template` (only `booking-confirmation` today), `to` (the column holding the
-guest's address) and optionally `code`, `when`, `party` and `name` (columns the email shows),
-`venue` (`{ "table", "name"?, "address"?, "phone"? }`, the app's one-row venue table) and `link`
-(a path under the customer side, up to 200 characters).
-
-A file in `files` stays private: a browser downloads it only at
-`GET /api/v1/public/files/<ref>/<row>/<column>` (`<ref>` is the entry's endpoint), which reads the
-row exactly as the entry's list would (its filters, its claim, its parent), then serves the file
-that column names, from the key's own database. A row the session cannot reach, an empty column
-or a link to somewhere else serves nothing (`404`), and no other public route serves a file.

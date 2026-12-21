@@ -9,7 +9,7 @@
 | `references/guides/phone-app--the-folder.md` | The folder | 1371 |
 | `references/guides/phone-app--write-a-screen.md` | Write a screen | 2108 |
 | `references/guides/phone-app--see-it.md` | See it | 1743 |
-| `references/guides/phone-app--the-app-key.md` | The app key | 2032 |
+| `references/guides/phone-app--the-app-key.md` | The app key | 2030 |
 | `references/guides/phone-app--what-it-does-not-do-yet.md` | What it does not do yet | 646 |
 | `references/guides/public-access--overview.md` | An app's public access | 539 |
 | `references/guides/public-access--what-the-install-shows-first.md` | What the install shows first | 1590 |
@@ -25,8 +25,8 @@
 | `references/guides/public-access--the-human-check.md` | The human check | 1611 |
 | `references/guides/public-access--limits-on-a-stranger-s-create.md` | Limits on a stranger's create | 2319 |
 | `references/guides/public-access--a-kiosk.md` | A kiosk | 2376 |
-| `references/guides/public-access--switches-in-the-settings-row.md` | Switches in the settings row | 915 |
-| `references/guides/public-access--what-an-add-on-adds.md` | What an add-on adds | 2366 |
+| `references/guides/public-access--switches-in-the-settings-row.md` | Switches in the settings row | 914 |
+| `references/guides/public-access--what-an-add-on-adds.md` | What an add-on adds | 2365 |
 | `references/guides/public-access--what-the-app-s-keys-can-never-do.md` | What the app's keys can never do | 1221 |
 | `references/guides/public-access--when-it-stops-answering.md` | When it stops answering | 710 |
 | `references/guides/public-access--origins.md` | Origins | 853 |
@@ -35,10 +35,11 @@
 | `references/guides/identity-and-own-links--overview.md` | Guests, their details and their own links | 1192 |
 | `references/guides/identity-and-own-links--a-person-found-by-address.md` | A person found by address | 6502 |
 | `references/guides/identity-and-own-links--a-row-s-own-link.md` | A row's own link | 4207 |
-| `references/guides/identity-and-own-links--keeping-a-session.md` | Keeping a session | 2225 |
+| `references/guides/identity-and-own-links--keeping-a-session.md` | Keeping a session | 5480 |
 | `references/guides/identity-and-own-links--sign-out-everywhere.md` | Sign out everywhere | 992 |
+| `references/guides/identity-and-own-links--download-my-data.md` | Download my data | 581 |
 | `references/guides/identity-and-own-links--delete-my-details.md` | Delete my details | 4424 |
-| `references/guides/identity-and-own-links--when-a-session-was-ended.md` | When a session was ended | 1139 |
+| `references/guides/identity-and-own-links--when-a-session-was-ended.md` | When a session was ended | 1276 |
 | `references/guides/identity-and-own-links--make-a-new-link.md` | Make a new link | 6391 |
 | `references/guides/identity-and-own-links--withheld-columns.md` | Withheld columns | 4012 |
 | `references/guides/identity-and-own-links--limits-on-a-guest-s-change.md` | Limits on a guest's change | 4391 |

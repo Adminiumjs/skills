@@ -23,6 +23,7 @@
 | `permissions` | no | Grants, in the forms below. |
 | `cloneFrom` | no | The key of another of this app's roles, whose grants this role also gets, and its `limits`. |
 | `screensOnly` | no | `true`: people with this role open the app's own screens and never the dashboard. |
+| `secondFactor` | no | `true`: the role grants nothing but opening the app's staff screens to a person who has not set up a second factor; they are asked to (below). Only an app's role. Needs Adminium 0.4.0-rc.17. |
 | `limits` | no | Per table ref, what the role's `update` there may change, what its `read` there shows, and which [rows](https://docs.adminium.dev/reference/manifest/#whose-a-row-is) its read, update and delete reach. See below. |
 
 A manifest cannot know the real table names or page ids, so it grants through placeholders:
@@ -35,7 +36,8 @@ A manifest cannot know the real table names or page ids, so it grants through pl
 | `addOn:<add-on key>:settings` | Edit that add-on's non-secret settings (the letterhead of an invoicing add-on). Only an add-on the app requires or suggests in [`addOns`](https://docs.adminium.dev/reference/manifest/#add-ons). A holder who does not manage add-ons finds a row for it in the rail's Library group, opening `/add-on-settings/<add-on key>`: the add-on's own settings control (its `settings.add-on.panel` fill, such as the closed-days picker of Holiday Calendars) above the generated fields. Needs Adminium 0.3.47. |
 | `page:@<add-on page or panel id>:view` | See a page or a record panel of an add-on the app requires or suggests (`page:@customiser-line:view`). The id starts with the add-on's key. `view` only. Needs Adminium 0.3.44. A page of an add-on made only for certain apps (one whose `attaches` does not name the dashboard) is on the dashboard while one of those apps has it connected and switched on, at `/add-ons/<add-on key>/<page ref>`, from 0.3.47. A screens-only role that holds the grant fetches the files shipped beside that page (`/api/v1/add-ons/<add-on key>/pages/<page ref>/files/…`, a starter font its panel draws with), not the page itself. |
 | `privacy:@:people` | Find, download and erase a person's data, on the dashboard's privacy page (`/studio/privacy?tab=person`). See below. Needs Adminium 0.3.47. |
-| `legal:@:edit` | Write and publish this install's own [legal texts](https://docs.adminium.dev/reference/manifest/#legal-texts) and its business identity, in Studio → Legal texts (`/studio/legal`); never another install's, and never the server's own set, which needs the privacy settings permission. Only an app's role, and only in an app with a `legal` block. The install check names each role that holds it, and an update that gives it to a role asks first. Needs Adminium 0.3.86. |
+| `legal:@:edit` | Write and publish this install's own [legal texts](https://docs.adminium.dev/reference/manifest/#legal-texts) and its business identity, in Admin → Legal texts (`/studio/legal`); never another install's, and never the server's own set, which needs the privacy settings permission. Only an app's role, and only in an app with a `legal` block. The install check names each role that holds it, and an update that gives it to a role asks first. Needs Adminium 0.3.86. |
+| `holds:@:enrol` | Make the rows a public entry's [`holds`](https://docs.adminium.dev/guides/apps/course-gates/#enrolling-the-source-door) reads (an enrolment, a credit, an accepted application, a class place), and move the columns it reads, from the dashboard, a bulk edit, an undo or an import. Without it such a write answers `403`. Only an app's role, and only in an app with an entry that holds by `rows`. Needs Adminium 0.4.0-rc.16. |
 
 `privacy:@:people` is given as the console key `system:privacy:people`: the role may search what
 the app keeps about one e-mail address, download it for the person, and erase them, past every
@@ -77,10 +79,3 @@ a page nor as a panel. A record panel also needs the role's grant on the panel's
 `read_pii` shows the table's personal columns in clear. Without it they read as `null`, listed in
 the row's `_masked`. A lookup into another table needs `read_pii` on that other table. See
 [Personal data](https://docs.adminium.dev/guides/apps/roles-and-staff-access/#personal-data).
-
-The plan refuses a `system:` grant, a wildcard, and a reference to a table or page the manifest
-does not declare. Grants are given once: an update adds what a new version asks for, and an
-operator's narrowing of an app role survives it.
-
-`limits` narrows the role's `update` on a table to some columns and, for some of those, to some
-values. The names are the ones [public access](https://docs.adminium.dev/reference/manifest/#public-access) uses:

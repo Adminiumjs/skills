@@ -3,7 +3,7 @@
 # Manifest spec: Legal texts
 
 `legal` names the legal texts an app's customer side shows, so Adminium keeps them for each install
-of the app. The owner writes them in **Studio → Legal texts** and publishes them as numbered
+of the app. The owner writes them in **Admin → Legal texts** and publishes them as numbered
 versions; the app reads the newest one from the public API. Needs Adminium 0.3.86. See
 [Legal texts](https://docs.adminium.dev/guides/legal-texts/) for what the owner sees.
 
@@ -18,7 +18,7 @@ versions; the app reads the newest one from the public API. Needs Adminium 0.3.8
 
 | Field | Required | Rule |
 |---|---|---|
-| `kinds` | yes | 1–4 of `legal_notice`, `privacy`, `terms` and `withdrawal_info`, each once: the texts the app shows. Each is needed: while one is empty, the owner is told so. Nothing is ever paused. |
+| `kinds` | yes | 1–5 of `legal_notice`, `privacy`, `terms`, `withdrawal_info` and `accessibility` (the accessibility statement the EU Accessibility Act asks of a business selling online; Adminium 0.4.0-rc.16, `legal.accessibility`), each once: the texts the app shows. Each is needed: while one is empty, the owner is told so. Nothing is ever paused. |
 | `whenEu` | no | Some of `kinds`, needed only while the app sells to consumers in the EU. Needs `eu`. |
 | `eu` | with `whenEu` | `{ "table", "column" }`: a `bool` or `int` column of the app's one-row settings table that says the app sells to consumers in the EU. While it can't be read, or holds neither yes nor no, the `whenEu` texts count as needed, except in a column with a `formula` rule (Adminium 0.3.87 or later): there an empty value is the formula's no. The legal kit's `eu_on` is such a column: 1 while there is no country set, the country is in the EU or the owner says yes, empty otherwise. |
 | `identity` | no | `{ "table", "name", "address"?, "email"?, "phone"? }`: the `text` or `enum` columns of the settings table that hold the business's name, its address (1–6 columns, one per line, in order), its e-mail and its phone. |
@@ -34,7 +34,7 @@ What Adminium does with it:
 - **One number per install.** A version holds every text the install shows, so an order names one
   number. A published version is never changed or deleted, and uninstalling the app keeps its
   versions (no page shows them any more).
-- **The business.** The name, address, e-mail and phone the owner writes in Studio come first. While
+- **The business.** The name, address, e-mail and phone the owner writes in Admin come first. While
   the owner has written none, the columns `identity` names are read live from the install's own
   settings. Never another install's business, and never the server's.
 - **Open on every surface.** `GET /public/legal` answers the install's newest published version,
@@ -90,11 +90,11 @@ brings it copies them into Adminium once. Two sources are read:
 |---|---|
 | `settings` | `{ "table", "columns" }`: columns of the settings row, by kind (`text` columns, each a kind of `kinds`). They become version 1. |
 | `versions` | `{ "table", "number", "publishedAt", "publishedBy"?, "columns" }`: a table of numbered versions. `number` is an `int` or `bigint` column, `publishedAt` a `timestamptz` or `date` one, `publishedBy` a `text` or `enum` one. Each version is copied with its own number, date and publisher, so the record of what an old order was shown stays what it was. |
-| `identity` | The same shape as `legal.identity`: the business named by columns the earlier version kept, copied into Studio while Studio names none. |
+| `identity` | The same shape as `legal.identity`: the business named by columns the earlier version kept, copied into Admin while Admin names none. |
 
 The copy runs once per install (Adminium remembers it), skips empty texts and can run again without
-making anything twice. It never stops an install or an update: a failure is logged, shown in Studio
-and tried again on the next update. If the owner already published texts in Studio, the earlier
+making anything twice. It never stops an install or an update: a failure is logged, shown in Admin
+and tried again on the next update. If the owner already published texts in Admin, the earlier
 texts become drafts instead, and only for kinds the owner has no draft of.
 
 The copy runs after the update writes the starting rows (`seeds`) of the tables it brings, so a

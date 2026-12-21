@@ -4,6 +4,17 @@
 
 | File | What it covers | Bytes |
 |---|---|---|
+| `references/manifest/a-self-made-app--a-buyer-s-withdrawal.md` | A self-made app — A buyer's withdrawal | 4462 |
+| `references/manifest/add-on-manifests.md` | Add-on manifests | 5803 |
+| `references/manifest/add-on-manifests--an-add-on-with-tables-of-its-own.md` | Add-on manifests — An add-on with tables of its own | 7808 |
+| `references/manifest/add-on-manifests--an-add-on-with-tables-of-its-own-2.md` | Add-on manifests — An add-on with tables of its own (part 2) | 4472 |
+| `references/manifest/add-on-manifests--what-an-app-s-role-may-hold-of-an-add-on-s-table.md` | Add-on manifests — What an app's role may hold of an add-on's table | 4079 |
+| `references/manifest/add-on-manifests--ledgers.md` | Add-on manifests — Ledgers | 7230 |
+| `references/manifest/add-on-manifests--ledgers-2.md` | Add-on manifests — Ledgers (part 2) | 1345 |
+| `references/manifest/add-on-manifests--the-price-question.md` | Add-on manifests — The price question | 2135 |
+| `references/manifest/add-on-manifests--the-design-question.md` | Add-on manifests — The design question | 1816 |
+| `references/manifest/add-on-manifests--shapes.md` | Add-on manifests — Shapes | 2541 |
+| `references/manifest/add-on-manifests--steps-for-automations.md` | Add-on manifests — Steps for Automations | 5011 |
 | `references/manifest/add-on-manifests--what-an-add-on-tells-the-assistant.md` | Add-on manifests — What an add-on tells the assistant | 1646 |
 | `references/manifest/add-on-manifests--stock-words.md` | Add-on manifests — Stock words | 2389 |
 | `references/manifest/add-on-manifests--a-tab-on-another-table-s-record.md` | Add-on manifests — A tab on another table's record | 3205 |

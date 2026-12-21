@@ -27,6 +27,7 @@ lines stay as hidden as the draft.
 |---|---|
 | `table` | The parent's table. Exactly one other entry on the same key reads it with `GET`: that entry is the parent. |
 | `via` | This table's foreign key to the parent, or the parent's foreign key to this table. |
+| `entry` | The parent's `name`, when more than one entry on the key reads `table` (a catalogue anyone reads beside the courses a person holds). Needs Adminium 0.4.0-rc.19. |
 
 A row is reached only where the parent entry reaches the row it belongs to, with the parent's
 filters and claim. An entry may be at most two steps from the entry its person claims (a
@@ -41,3 +42,28 @@ child's rows are read by. No entry on the key that creates or changes the parent
 it, choose its values or fill it by default (`writable`, `writableValues`, `defaults`): a browser
 that could would re-point its own row at another person's child and read it. An entry that only
 reads writes nothing, so it does not count.
+
+#### Children of a list anyone reads
+
+The chain may also end on a list anyone reads: an entry with no `claim`, `claimedBy`, `level`,
+`holds` or `unlockBy`, such as a course list filtered to published courses. Its children are then
+read by anyone too, with no session, and only where the list's own filters keep the parent row:
+a published course's modules and lesson titles are read on the course page, and a draft course's
+are not, nor are they once the course goes back to draft.
+
+```json
+{ "table": "courses", "methods": ["GET"], "select": ["id", "title"],
+  "filters": [{ "column": "state", "op": "eq", "value": "published" }] },
+{ "table": "modules", "methods": ["GET"], "select": ["id", "course_id", "title"],
+  "visibleWith": { "table": "courses", "via": "course_id" } },
+{ "table": "lessons", "methods": ["GET"], "select": ["id", "module_id", "title"],
+  "visibleWith": { "table": "modules", "via": "module_id" } },
+{ "table": "lessons", "methods": ["GET"], "select": ["id", "title", "body"],
+  "filters": [{ "column": "preview", "op": "eq", "value": true }],
+  "visibleWith": { "table": "modules", "via": "module_id" } }
+```
+
+Such a child only reads (`GET`), takes no `level`, serves no `files` or `documents`, and shows no
+personal data, as any entry anyone may call. Its endpoint is named as a list anyone reads (the
+table's name, then `_2`… for another on the same table). Needs Adminium 0.4.0-rc.17 (the word
+`publicAccess.visibleWith.open`).

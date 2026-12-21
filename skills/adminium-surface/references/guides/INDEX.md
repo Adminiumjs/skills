@@ -14,11 +14,11 @@
 | `references/guides/building-a-side--a-staff-side--the-copy-s-landing-pages.md` | A staff side — The copy's Landing pages | 3206 |
 | `references/guides/building-a-side--a-staff-side--its-place-in-the-dashboard.md` | A staff side — Its place in the dashboard | 3575 |
 | `references/guides/building-a-side--a-customer-side.md` | A customer side | 5128 |
-| `references/guides/building-a-side--a-customer-side--which-customer-surface-it-is.md` | A customer side — Which customer surface it is | 6298 |
+| `references/guides/building-a-side--a-customer-side--which-customer-surface-it-is.md` | A customer side — Which customer surface it is | 6297 |
 | `references/guides/building-a-side--pages-and-their-addresses.md` | Pages and their addresses | 3134 |
 | `references/guides/building-a-side--every-copy-of-the-app.md` | Every copy of the app | 2535 |
-| `references/guides/building-a-side--showing-pages-in-a-customer-side.md` | Showing pages in a customer side | 5704 |
-| `references/guides/building-a-side--moving-a-copy-to-the-site-page-format.md` | Moving a copy to the site page format | 2051 |
+| `references/guides/building-a-side--showing-pages-in-a-customer-side.md` | Showing pages in a customer side | 5703 |
+| `references/guides/building-a-side--moving-a-copy-to-the-site-page-format.md` | Moving a copy to the site page format | 2050 |
 | `references/guides/building-a-side--the-venue-s-clock-and-money.md` | The venue's clock and money | 769 |
 | `references/guides/building-a-side--looking-at-a-side-without-adminium.md` | Looking at a side without Adminium | 1224 |
 | `references/guides/building-a-side--what-a-served-screen-may-not-load.md` | What a served screen may not load | 783 |
@@ -48,8 +48,8 @@
 | `references/guides/public-access--the-human-check.md` | The human check | 1611 |
 | `references/guides/public-access--limits-on-a-stranger-s-create.md` | Limits on a stranger's create | 2319 |
 | `references/guides/public-access--a-kiosk.md` | A kiosk | 2376 |
-| `references/guides/public-access--switches-in-the-settings-row.md` | Switches in the settings row | 915 |
-| `references/guides/public-access--what-an-add-on-adds.md` | What an add-on adds | 2366 |
+| `references/guides/public-access--switches-in-the-settings-row.md` | Switches in the settings row | 914 |
+| `references/guides/public-access--what-an-add-on-adds.md` | What an add-on adds | 2365 |
 | `references/guides/public-access--what-the-app-s-keys-can-never-do.md` | What the app's keys can never do | 1221 |
 | `references/guides/public-access--when-it-stops-answering.md` | When it stops answering | 710 |
 | `references/guides/public-access--origins.md` | Origins | 853 |
@@ -58,10 +58,11 @@
 | `references/guides/identity-and-own-links--overview.md` | Guests, their details and their own links | 1192 |
 | `references/guides/identity-and-own-links--a-person-found-by-address.md` | A person found by address | 6502 |
 | `references/guides/identity-and-own-links--a-row-s-own-link.md` | A row's own link | 4207 |
-| `references/guides/identity-and-own-links--keeping-a-session.md` | Keeping a session | 2225 |
+| `references/guides/identity-and-own-links--keeping-a-session.md` | Keeping a session | 5480 |
 | `references/guides/identity-and-own-links--sign-out-everywhere.md` | Sign out everywhere | 992 |
+| `references/guides/identity-and-own-links--download-my-data.md` | Download my data | 581 |
 | `references/guides/identity-and-own-links--delete-my-details.md` | Delete my details | 4424 |
-| `references/guides/identity-and-own-links--when-a-session-was-ended.md` | When a session was ended | 1139 |
+| `references/guides/identity-and-own-links--when-a-session-was-ended.md` | When a session was ended | 1276 |
 | `references/guides/identity-and-own-links--make-a-new-link.md` | Make a new link | 6391 |
 | `references/guides/identity-and-own-links--withheld-columns.md` | Withheld columns | 4012 |
 | `references/guides/identity-and-own-links--limits-on-a-guest-s-change.md` | Limits on a guest's change | 4391 |
@@ -78,7 +79,5 @@
 | `references/guides/public-pictures--declaring-them.md` | Declaring them | 2152 |
 | `references/guides/public-pictures--what-a-page-puts-in-img-src.md` | What a page puts in `<img src>` | 1475 |
 | `references/guides/public-pictures--when-a-picture-is-served.md` | When a picture is served | 1448 |
-| `references/guides/public-pictures--cleaned-once-and-kept.md` | Cleaned once, and kept | 1547 |
-| `references/guides/public-pictures--caching.md` | Caching | 1121 |
 
 More: `references/guides/INDEX-2.md`

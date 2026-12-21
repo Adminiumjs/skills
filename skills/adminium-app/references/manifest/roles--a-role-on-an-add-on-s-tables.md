@@ -35,6 +35,24 @@ the entry gives: `readable` needs `read`, `writable` needs `update`, `creatable`
 The grant is live while the add-on is connected to the app; the add-on's table and column names
 are checked then. An add-on's own roles grant its tables through `permissions`, not `tables`.
 
+A reach on an add-on's table may go **through the app's own rows** (`host`): the rows the app's rows
+link to, of those the person reaches. `host.table` is one of the app's tables and `host.column` its
+link to the add-on's table (`rules.addOnLink`), or, with `via`, to the add-on table this table's
+`via` column links to. The reach is judged on the app's rows, and nothing else goes beside it:
+
+```json
+{ "addOn": "forms", "table": "forms", "actions": ["read", "update"],
+  "limit": { "rows": { "read": { "reach": "own", "host": { "table": "assignments", "column": "form_id" } } } } }
+```
+
+A forms add-on's quizzes, and the answers to them, are reached only this way (or by the Super
+Admin), and for each action on its own: a role that reaches them through `host` for `read` alone
+reads and makes a quiz but changes none, whatever Forms role the person also holds (the add-on's
+own roles reach no quiz). To let a teacher publish and key the quiz they made, give the update the
+same reach (`"update": { "reach": "own", "host": { … } }`), as far as the add-on's `appGrants`
+let an app's role update its forms. Needs Adminium 0.4.0-rc.16 (`rows.host`). From 0.4.0-rc.18 the same reach also reaches a
+form no row of `host.table` links yet, for the person who made it. See [Quizzes](https://docs.adminium.dev/guides/apps/quizzes/#who-reaches-a-quiz-through-the-apps-own-rows).
+
 The add-on may say how far an app's role goes on each of its tables
 ([`appGrants`](https://docs.adminium.dev/reference/manifest/#what-an-apps-role-may-hold-of-an-add-ons-table)). An entry is then cut to it: an
 action or a column past it is left out, and an entry that asks for every column is given the
@@ -42,4 +60,4 @@ add-on's columns, never all of them. Nothing past it is ever written. The instal
 role's hold with its columns, and says what was asked for and not given. An update whose roles
 would hold more than the running version's (a new action, a new column, a column list that becomes
 every column) is refused with `ROLE_TABLES_WIDER` until the update is sent with
-`"roleTables": true`. The update's check in Studio shows what is new, and pressing Update sends it.
+`"roleTables": true`. The update's check in Admin shows what is new, and pressing Update sends it.

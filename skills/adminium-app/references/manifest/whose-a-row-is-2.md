@@ -2,6 +2,19 @@
 
 # Manifest spec: Whose a row is
 
+**`via`** beside `by` judges a row of a table that hangs off a parent (its `belongs` has
+`{ "via": "<link>" }`) by a staff column of THAT parent, and by nothing else: `by` then names a
+column of the row the link points at. A sales manager reaches the visits of the deals somebody
+she leads owns, and not a visit on another team's deal, even where her rep helps on that deal or
+the visit itself names her rep:
+
+```json
+"limits": {
+  "deals":       { "rows": { "read": { "reach": "team", "by": "owner_id" }, "update": { "reach": "team", "by": "owner_id" } } },
+  "site_visits": { "rows": { "read": { "reach": "team", "via": "deal_id", "by": "owner_id" },
+                             "update": { "reach": "team", "via": "deal_id", "by": "owner_id" } } } }
+```
+
 `reach` is `own` (the parent names the person) or `team` (the person, or somebody they lead);
 `unowned` is not taken. `via` must be one of the table's own `belongs` links and `by` a staff
 column (`rules.staff`) of the table it points at. It holds on every door a reach holds on: the
@@ -43,6 +56,25 @@ parent is theirs by its own column as before, and a row of theirs made before is
 removed as before. The role editor keeps it through a save and says it in words ("but not as
 someone listed in Deal members"). Needs Adminium 0.3.36 (`rows.notThrough`).
 
+**`listedWhile`** keeps a listing, and counts only its rows that also hold a value: `in` some
+values, or `isNull` (empty, or not). A teacher listed on a course reads its goes and marks, and
+changes them only where the listing says they grade:
+
+```json
+"limits": {
+  "grades": { "rows": { "read": { "reach": "own" },
+                        "update": { "reach": "own", "listedWhile": { "table": "course_staff", "column": "grades", "in": [true] } } } } }
+```
+
+It is one listing, or a list of one to four, each named once. Each `table` is the `table` of a
+`through` way of this table, or of a table it hangs off by `via`, as for `notThrough`; its `column`
+is a column of the listing, and each value fits it. The way's own `while` holds as well. It is
+refused beside `via` and with `reach: all`, and on a private table. It holds on every door the
+reach holds on: a row it leaves out is not there to the person for that action (`404`), and a new
+row hung under a parent is judged by the parent with the listing narrowed too (`403`, reason
+`parent-not-theirs`). The role editor keeps it through a save and says it in words. Needs Adminium
+0.4.0-rc.16 (`rows.listedWhile`). See [Quizzes](https://docs.adminium.dev/guides/apps/quizzes/#grading-a-listing-that-says-who-grades).
+
 An action may name **several reaches**, as a list of one to four: any one of them is enough, and
 each is its own whole test (its `while`, `unowned` and `by` hold for it alone), as two roles'
 reaches are. An account manager reads every won deal, and an open one only while he is listed on
@@ -71,41 +103,3 @@ own `belongs` names) are changed only by somebody the stored row names in one of
 leads that person where the role's reach is `team`. Somebody who reaches the row another way (a
 helper listed on it, a cover, the owner of its parent) works on the row and cannot give it away
 or take it. A record's `handOver` button frees whom the row may go to, not who may hand it over.
-
-Where such a column is kept as a copy of the row's parent (`copy` with `mode: "always"`), the
-person is decided by the link: a writer held to some rows sets that link only to a parent that
-names them there (or somebody they lead, with `set: "team"`), and is refused 403 with reason
-`parent-not-theirs` otherwise. And the person column of a table that another table's `belongs`
-reads `through` takes only somebody who reads at least one of those tables (422, the field
-marked `cannot-open`), whoever writes: a person on the dashboard, a bulk edit, an import (by
-somebody nothing limits too), a rule's write step, the row an effect moves, a timed move, and
-the owner's code. Every one of them is judged on the row as its rules leave it, a person's own
-change and new row included (from 0.3.35), so a stamp that puts a person into such a column (its
-writer, or a person copied from another column) is held to the same. See
-[Whose a row is](https://docs.adminium.dev/guides/apps/whose-a-row-is/).
-
-**`handOver`**, on one of a table's [`states.actions`](https://docs.adminium.dev/reference/manifest/#states), marks the one write in which a
-person limited to their own rows may name a colleague: the button asks for a staff column and
-sets it to anybody.
-
-```json
-{ "id": "hand-over", "label": { "en-US": "Hand over" }, "set": {}, "in": ["open"], "ask": ["owner_id"], "handOver": true }
-```
-
-Anybody, that is, who can work the row: an active person whose roles read and change the table,
-with a reach that holds the row in the state it is in (an account manager who reaches a deal
-once it is won is not given an open one). Anyone else is refused 422, the field marked
-`cannot-open`. A writer held to some rows who names somebody by a plain change, in a column
-whose `belongs` way says `set: "anyone"`, is held to the same: the button is not the only door
-to the column.
-
-**`carries`**, beside `handOver`, moves the old person's child rows to the new one in the
-hand-over's own write: a deal handed over takes its owner's booked visits and open follow-ups
-along, and leaves a visit already made, and a colleague's rows on the deal, where they are.
-
-```json
-{ "id": "hand-over", "label": { "en-US": "Hand over" }, "set": {}, "in": ["open"], "ask": ["owner_id"], "handOver": true,
-  "carries": [
-    { "table": "site_visits", "via": "deal_id", "column": "rep_id", "where": [{ "column": "state", "in": ["booked"] }] },
-    { "table": "follow_ups", "via": "deal_id", "column": "owner_id", "where": [{ "column": "done", "eq": false }] } ] }
-```
