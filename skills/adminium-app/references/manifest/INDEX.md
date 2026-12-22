@@ -13,7 +13,7 @@
 | `references/manifest/requiredschema.md` | requiredSchema | 720 |
 | `references/manifest/requiredschema--table-names-and-prefixed.md` | requiredSchema — Table names and `prefixed` | 1246 |
 | `references/manifest/requiredschema--what-the-plan-does-with-each-table.md` | requiredSchema — What the plan does with each table | 3104 |
-| `references/manifest/requiredschema--tables.md` | requiredSchema — Tables | 5792 |
+| `references/manifest/requiredschema--tables.md` | requiredSchema — Tables | 6303 |
 | `references/manifest/requiredschema--columns.md` | requiredSchema — Columns | 7388 |
 | `references/manifest/requiredschema--columns-2.md` | requiredSchema — Columns (part 2) | 3978 |
 | `references/manifest/requiredschema--column-rules.md` | requiredSchema — Column rules | 7635 |
@@ -35,14 +35,18 @@
 | `references/manifest/requiredschema--capacity-2.md` | requiredSchema — Capacity (part 2) | 5558 |
 | `references/manifest/requiredschema--booking.md` | requiredSchema — Booking | 7410 |
 | `references/manifest/requiredschema--booking-2.md` | requiredSchema — Booking (part 2) | 2165 |
-| `references/manifest/requiredschema--a-resource-and-a-time.md` | requiredSchema — A resource and a time | 5609 |
-| `references/manifest/requiredschema--states.md` | requiredSchema — States | 7604 |
+| `references/manifest/requiredschema--a-resource-and-a-time.md` | requiredSchema — A resource and a time | 6425 |
+| `references/manifest/requiredschema--a-weekly-timetable.md` | requiredSchema — A weekly timetable | 7563 |
+| `references/manifest/requiredschema--a-weekly-timetable-2.md` | requiredSchema — A weekly timetable (part 2) | 658 |
+| `references/manifest/requiredschema--states.md` | requiredSchema — States | 7725 |
 | `references/manifest/requiredschema--states-2.md` | requiredSchema — States (part 2) | 7486 |
 | `references/manifest/requiredschema--states-3.md` | requiredSchema — States (part 3) | 7516 |
 | `references/manifest/requiredschema--states-4.md` | requiredSchema — States (part 4) | 7411 |
 | `references/manifest/requiredschema--states-5.md` | requiredSchema — States (part 5) | 5796 |
 | `references/manifest/requiredschema--buttons-on-a-record.md` | requiredSchema — Buttons on a record | 3020 |
-| `references/manifest/requiredschema--postings.md` | requiredSchema — Postings | 4425 |
+| `references/manifest/requiredschema--a-place-booked-by-what-a-person-holds.md` | requiredSchema — A place booked by what a person holds | 7700 |
+| `references/manifest/requiredschema--a-place-booked-by-what-a-person-holds-2.md` | requiredSchema — A place booked by what a person holds (part 2) | 6534 |
+| `references/manifest/requiredschema--postings.md` | requiredSchema — Postings | 4714 |
 | `references/manifest/requiredschema--a-price-an-add-on-lowers.md` | requiredSchema — A price an add-on lowers | 3110 |
 | `references/manifest/requiredschema--a-design-an-add-on-checks.md` | requiredSchema — A design an add-on checks | 3227 |
 | `references/manifest/requiredschema--removed-rows.md` | requiredSchema — Removed rows | 3442 |
@@ -62,9 +66,10 @@
 | `references/manifest/pages--a-page-kept-off-the-sidebar.md` | Pages — A page kept off the sidebar | 1236 |
 | `references/manifest/pages--navlinks.md` | Pages — navLinks | 2645 |
 | `references/manifest/frontends.md` | Frontends | 6600 |
-| `references/manifest/whose-a-row-is.md` | Whose a row is | 7502 |
-| `references/manifest/whose-a-row-is-2.md` | Whose a row is (part 2) | 7175 |
-| `references/manifest/whose-a-row-is-3.md` | Whose a row is (part 3) | 4494 |
+| `references/manifest/whose-a-row-is.md` | Whose a row is | 7717 |
+| `references/manifest/whose-a-row-is-2.md` | Whose a row is (part 2) | 7367 |
+| `references/manifest/whose-a-row-is-3.md` | Whose a row is (part 3) | 5688 |
+| `references/manifest/whose-a-row-is--special-data.md` | Whose a row is — Special data | 3943 |
 | `references/manifest/roles.md` | Roles | 7640 |
 | `references/manifest/roles-2.md` | Roles (part 2) | 5033 |
 | `references/manifest/roles--a-role-that-needs-a-second-factor.md` | Roles — A role that needs a second factor | 1340 |
@@ -78,17 +83,10 @@
 | `references/manifest/documents--a-list-of-an-add-on-s-rows.md` | Documents — A list of an add-on's rows | 1524 |
 | `references/manifest/documents--documents-that-print-a-money-code.md` | Documents — Documents that print a money code | 987 |
 | `references/manifest/emails.md` | Emails | 850 |
-| `references/manifest/emails--outbox.md` | Emails — outbox | 6858 |
+| `references/manifest/emails--outbox.md` | Emails — outbox | 6884 |
 | `references/manifest/emails--outbox-2.md` | Emails — outbox (part 2) | 7756 |
 | `references/manifest/emails--outbox-3.md` | Emails — outbox (part 3) | 7764 |
 | `references/manifest/emails--outbox-4.md` | Emails — outbox (part 4) | 3248 |
 | `references/manifest/emails--a-reply-to-the-rep.md` | Emails — A reply to the rep | 1672 |
-| `references/manifest/emails--marketing-or-service.md` | Emails — Marketing or service | 1710 |
-| `references/manifest/emails--a-kind-s-purpose.md` | Emails — A kind's purpose | 1036 |
-| `references/manifest/emails--a-survey-s-link.md` | Emails — A survey's link | 4389 |
-| `references/manifest/emails--held-messages.md` | Emails — Held messages | 4100 |
-| `references/manifest/emails--emailtemplates.md` | Emails — emailTemplates | 7452 |
-| `references/manifest/emails--emailtemplates-2.md` | Emails — emailTemplates (part 2) | 7601 |
-| `references/manifest/texts.md` | Texts | 1894 |
 
 More: `references/manifest/INDEX-2.md`
