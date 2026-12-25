@@ -22,3 +22,8 @@ Sideloading is a first-class source, not an escape hatch: the uploaded bytes go
 through the same hash verification and hardened unpack as a bundled or
 catalog-fetched package. A tarball that does not match the hash you pasted is
 refused.
+
+An official package that a release of Adminium has bundled works the same when you upload it, and
+goes on working when you update Adminium. An older version also keeps its faults, so update the
+add-on when a release note names one in it. On a server that can reach the catalog, **Update**
+downloads the new package itself.

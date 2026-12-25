@@ -13,7 +13,7 @@
 | `references/guides/public-pictures--cleaned-once-and-kept.md` | Cleaned once, and kept | 1547 |
 | `references/guides/public-pictures--caching.md` | Caching | 1121 |
 | `references/guides/public-pictures--sizes-and-types.md` | Sizes and types | 1200 |
-| `references/guides/public-pictures--pictures-only-members-see.md` | Pictures only members see | 3181 |
+| `references/guides/public-pictures--pictures-only-members-see.md` | Pictures only members see | 3509 |
 | `references/guides/public-pictures--rate-limits.md` | Rate limits | 778 |
 | `references/guides/public-pictures--upgrading.md` | Upgrading | 272 |
 | `references/guides/public-assets--overview.md` | Models, fonts and SVG pieces on public pages | 797 |
@@ -68,6 +68,6 @@
 | `references/guides/booking-rules--limits--night-limits.md` | Limits — Night limits | 4311 |
 | `references/guides/booking-rules--several-limits-on-one-table.md` | Several limits on one table | 1089 |
 | `references/guides/booking-rules--holds.md` | Holds | 3868 |
-| `references/guides/booking-rules--locks-and-busy-writers.md` | Locks and busy writers | 2372 |
+| `references/guides/booking-rules--locks-and-busy-writers.md` | Locks and busy writers | 2545 |
 | `references/guides/booking-rules--what-a-guest-can-ask.md` | What a guest can ask | 5734 |
 | `references/guides/booking-rules--when-a-limit-refuses-a-write.md` | When a limit refuses a write | 1929 |

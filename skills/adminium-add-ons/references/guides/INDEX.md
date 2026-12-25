@@ -35,7 +35,7 @@
 | `references/guides/add-ons-with-tables--starting-rows.md` | Starting rows | 525 |
 | `references/guides/add-ons-with-tables--updating.md` | Updating | 1144 |
 | `references/guides/add-ons-with-tables--removing.md` | Removing | 691 |
-| `references/guides/add-ons-with-tables--a-ledger-and-code-that-decides.md` | A ledger, and code that decides | 3020 |
+| `references/guides/add-ons-with-tables--a-ledger-and-code-that-decides.md` | A ledger, and code that decides | 3171 |
 | `references/guides/add-ons-with-tables--checking-a-design.md` | Checking a design | 2313 |
 | `references/guides/add-ons-with-tables--a-panel-on-another-table-s-record.md` | A panel on another table's record | 775 |
 | `references/guides/add-ons-with-tables--what-an-app-s-roles-may-hold-of-its-tables.md` | What an app's roles may hold of its tables | 4242 |
@@ -56,7 +56,7 @@
 | `references/guides/emails--links.md` | Links | 849 |
 | `references/guides/emails--upgrading.md` | Upgrading | 1762 |
 | `references/guides/status-pages--overview.md` | A status page by private link | 674 |
-| `references/guides/status-pages--what-the-page-shows.md` | What the page shows | 3166 |
+| `references/guides/status-pages--what-the-page-shows.md` | What the page shows | 3323 |
 | `references/guides/status-pages--ask-for-an-answer.md` | Ask for an answer | 5401 |
 | `references/guides/status-pages--what-it-never-shows.md` | What it never shows | 1229 |
 | `references/guides/status-pages--send-the-link.md` | Send the link | 3161 |
