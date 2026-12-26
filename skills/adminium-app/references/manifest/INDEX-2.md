@@ -4,6 +4,13 @@
 
 | File | What it covers | Bytes |
 |---|---|---|
+| `references/manifest/documents--documents-that-print-a-money-code.md` | Documents — Documents that print a money code | 987 |
+| `references/manifest/emails.md` | Emails | 850 |
+| `references/manifest/emails--outbox.md` | Emails — outbox | 6884 |
+| `references/manifest/emails--outbox-2.md` | Emails — outbox (part 2) | 7790 |
+| `references/manifest/emails--outbox-3.md` | Emails — outbox (part 3) | 6609 |
+| `references/manifest/emails--outbox-4.md` | Emails — outbox (part 4) | 7756 |
+| `references/manifest/emails--outbox-5.md` | Emails — outbox (part 5) | 3750 |
 | `references/manifest/emails--a-reply-to-the-rep.md` | Emails — A reply to the rep | 1672 |
 | `references/manifest/emails--marketing-or-service.md` | Emails — Marketing or service | 1710 |
 | `references/manifest/emails--a-kind-s-purpose.md` | Emails — A kind's purpose | 1036 |
@@ -17,11 +24,11 @@
 | `references/manifest/texts--textreplies.md` | Texts — textReplies | 819 |
 | `references/manifest/texts--conversations-for-an-app-s-roles.md` | Texts — Conversations for an app's roles | 1101 |
 | `references/manifest/status-pages.md` | Status pages | 7230 |
-| `references/manifest/people.md` | People | 979 |
-| `references/manifest/people-2.md` | People (part 2) | 7098 |
-| `references/manifest/people-3.md` | People (part 3) | 2802 |
+| `references/manifest/people.md` | People | 4244 |
+| `references/manifest/people-2.md` | People (part 2) | 7430 |
+| `references/manifest/people--people-handed-to-an-add-on.md` | People — People handed to an add-on | 5238 |
 | `references/manifest/staff-accounts.md` | Staff accounts | 5204 |
-| `references/manifest/what-an-app-keeps-and-for-how-long.md` | What an app keeps, and for how long | 2533 |
+| `references/manifest/what-an-app-keeps-and-for-how-long.md` | What an app keeps, and for how long | 2564 |
 | `references/manifest/what-an-app-keeps-and-for-how-long--when-something-still-points-at-a-row.md` | What an app keeps, and for how long — When something still points at a row | 4115 |
 | `references/manifest/what-an-app-keeps-and-for-how-long--what-waits-a-week.md` | What an app keeps, and for how long — What waits a week | 1742 |
 | `references/manifest/what-an-app-keeps-and-for-how-long--what-the-nightly-deletion-costs.md` | What an app keeps, and for how long — What the nightly deletion costs | 1007 |
@@ -49,7 +56,7 @@
 | `references/manifest/public-access--a-box-for-texts.md` | Public access — A box for texts | 4158 |
 | `references/manifest/public-access--a-row-s-own-link.md` | Public access — A row's own link | 3677 |
 | `references/manifest/public-access--delete-my-details.md` | Public access — Delete my details | 2927 |
-| `references/manifest/public-access--download-my-data.md` | Public access — Download my data | 904 |
+| `references/manifest/public-access--download-my-data.md` | Public access — Download my data | 955 |
 | `references/manifest/public-access--the-enrol-door.md` | Public access — The enrol door | 4292 |
 | `references/manifest/public-access--reads-for-a-signed-in-guest.md` | Public access — Reads for a signed-in guest | 556 |
 | `references/manifest/public-access--withheld-columns.md` | Public access — Withheld columns | 2088 |
@@ -73,9 +80,5 @@
 | `references/manifest/automations--a-person-s-name-and-the-record-s-address.md` | Automations — A person's name, and the record's address | 1290 |
 | `references/manifest/automations--the-person-on-the-row.md` | Automations — The person on the row | 1887 |
 | `references/manifest/automations--an-amount-of-time-the-business-sets.md` | Automations — An amount of time the business sets | 1643 |
-| `references/manifest/automations--a-value-from-the-settings-row-and-a-day-so-many-days-on.md` | Automations — A value from the settings row, and a day so many days on | 3507 |
-| `references/manifest/automations--once-per-spell.md` | Automations — Once per spell | 691 |
-| `references/manifest/automations--quiet-hours-and-urgent.md` | Automations — Quiet hours and urgent | 1412 |
-| `references/manifest/automations--a-summary-for-each-person.md` | Automations — A summary for each person | 7417 |
 
 More: `references/manifest/INDEX-3.md`

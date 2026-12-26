@@ -4,6 +4,10 @@
 
 | File | What it covers | Bytes |
 |---|---|---|
+| `references/guides/booking-rules--when-a-limit-refuses-a-write.md` | When a limit refuses a write | 1929 |
+| `references/guides/timed-moves--overview.md` | Timed moves on the venue's clock | 853 |
+| `references/guides/timed-moves--a-timed-move.md` | A timed move | 1877 |
+| `references/guides/timed-moves--moments.md` | Moments | 3425 |
 | `references/guides/timed-moves--the-venue-s-clock.md` | The venue's clock | 560 |
 | `references/guides/timed-moves--the-job-that-makes-the-moves.md` | The job that makes the moves | 2092 |
 | `references/guides/timed-moves--rows-the-job-sets-aside.md` | Rows the job sets aside | 1431 |
@@ -20,15 +24,19 @@
 | `references/guides/postings--a-posting.md` | A posting | 1971 |
 | `references/guides/postings--the-moment-a-phase-fires.md` | The moment a phase fires | 1040 |
 | `references/guides/postings--the-lines-of-an-order.md` | The lines of an order | 1707 |
-| `references/guides/postings--put-it-back-first.md` | Put it back first | 3442 |
+| `references/guides/postings--put-it-back-first.md` | Put it back first | 3576 |
 | `references/guides/postings--a-hold-has-an-end.md` | A hold has an end | 1103 |
 | `references/guides/postings--hearing-back.md` | Hearing back | 3743 |
+| `references/guides/postings--when-the-row-is-about-a-person.md` | When the row is about a person | 915 |
+| `references/guides/postings--when-the-row-is-somebody-s-leave.md` | When the row is somebody's leave | 1485 |
 | `references/guides/postings--what-a-rule-cannot-stand-on.md` | What a rule cannot stand on | 749 |
-| `references/guides/postings--every-way-of-writing-a-row.md` | Every way of writing a row | 1718 |
+| `references/guides/postings--every-way-of-writing-a-row.md` | Every way of writing a row | 1794 |
 | `references/guides/postings--trying-a-save-first.md` | Trying a save first | 868 |
-| `references/guides/postings--when-the-add-on-cannot-be-asked.md` | When the add-on cannot be asked | 1366 |
+| `references/guides/postings--when-the-add-on-cannot-be-asked.md` | When the add-on cannot be asked | 3462 |
+| `references/guides/postings--worked-out-again.md` | Worked out again | 2402 |
 | `references/guides/postings--what-the-owner-can-change.md` | What the owner can change | 747 |
-| `references/guides/postings--what-a-writer-is-told.md` | What a writer is told | 1569 |
+| `references/guides/postings--asking-who-somebody-is.md` | Asking who somebody is | 1875 |
+| `references/guides/postings--what-a-writer-is-told.md` | What a writer is told | 2395 |
 | `references/guides/discounts-and-codes--overview.md` | Discounts, codes and refunds worked out by Adminium | 879 |
 | `references/guides/discounts-and-codes--a-price-rule.md` | A price rule | 1737 |
 | `references/guides/discounts-and-codes--when-the-price-is-asked.md` | When the price is asked | 1060 |
@@ -38,7 +46,7 @@
 | `references/guides/discounts-and-codes--uses-are-recorded-once.md` | Uses are recorded once | 1003 |
 | `references/guides/discounts-and-codes--a-reduction-by-hand.md` | A reduction by hand | 596 |
 | `references/guides/discounts-and-codes--what-a-return-gives-back.md` | What a return gives back | 1136 |
-| `references/guides/discounts-and-codes--when-the-add-on-cannot-be-asked.md` | When the add-on cannot be asked | 793 |
+| `references/guides/discounts-and-codes--when-the-add-on-cannot-be-asked.md` | When the add-on cannot be asked | 2321 |
 | `references/guides/discounts-and-codes--what-the-owner-can-change.md` | What the owner can change | 809 |
 | `references/guides/discounts-and-codes--trying-an-offer-before-it-is-on.md` | Trying an offer before it is on | 586 |
 | `references/guides/undo-a-status-move--overview.md` | Undo a status move | 827 |
@@ -83,12 +91,5 @@
 | `references/guides/status-pages--what-staff-do.md` | What staff do | 1019 |
 | `references/guides/status-pages--what-keeps-the-link-private.md` | What keeps the link private | 723 |
 | `references/guides/public-access--overview.md` | An app's public access | 539 |
-| `references/guides/public-access--what-the-install-shows-first.md` | What the install shows first | 1590 |
-| `references/guides/public-access--what-the-install-makes.md` | What the install makes | 2070 |
-| `references/guides/public-access--orders-with-their-lines.md` | Orders with their lines | 592 |
-| `references/guides/public-access--guests-finding-their-own-booking.md` | Guests finding their own booking | 1498 |
-| `references/guides/public-access--a-person-s-own-rows.md` | A person's own rows | 3259 |
-| `references/guides/public-access--the-emailed-code.md` | The emailed code | 4456 |
-| `references/guides/public-access--signing-in-with-an-emailed-link.md` | Signing in with an emailed link | 1993 |
 
 More: `references/guides/INDEX-3.md`

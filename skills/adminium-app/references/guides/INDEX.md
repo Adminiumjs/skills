@@ -10,10 +10,12 @@
 | `references/guides/manifest-by-task--a-choice-column.md` | A choice column | 1243 |
 | `references/guides/manifest-by-task--a-signature-or-photos-on-a-row.md` | A signature or photos on a row | 1269 |
 | `references/guides/manifest-by-task--a-page-a-customer-opens-with-a-private-link.md` | A page a customer opens with a private link | 1066 |
+| `references/guides/manifest-by-task--open-a-screen-without-a-signal.md` | Open a screen without a signal | 712 |
+| `references/guides/manifest-by-task--a-shared-tablet-people-use-with-a-pin.md` | A shared tablet people use with a PIN | 602 |
 | `references/guides/manifest-by-task--add-a-dashboard-page.md` | Add a dashboard page | 3320 |
 | `references/guides/manifest-by-task--a-board-with-its-own-columns.md` | A board with its own columns | 5868 |
 | `references/guides/manifest-by-task--buttons-on-a-record-page.md` | Buttons on a record page | 1587 |
-| `references/guides/manifest-by-task--add-a-role.md` | Add a role | 2153 |
+| `references/guides/manifest-by-task--add-a-role.md` | Add a role | 2463 |
 | `references/guides/manifest-by-task--let-customers-read-or-add.md` | Let customers read or add | 3126 |
 | `references/guides/manifest-by-task--let-a-customer-find-their-own-row.md` | Let a customer find their own row | 3024 |
 | `references/guides/manifest-by-task--sample-data.md` | Sample data | 1678 |
@@ -21,7 +23,7 @@
 | `references/guides/manifest-by-task--emails.md` | Emails | 721 |
 | `references/guides/manifest-by-task--marketing-or-service-mail.md` | Marketing or service mail | 1202 |
 | `references/guides/manifest-by-task--the-people-the-app-keeps.md` | The people the app keeps | 1930 |
-| `references/guides/manifest-by-task--a-table-the-law-keeps.md` | A table the law keeps | 599 |
+| `references/guides/manifest-by-task--a-table-the-law-keeps.md` | A table the law keeps | 632 |
 | `references/guides/manifest-by-task--build-on-an-add-on.md` | Build on an add-on | 1236 |
 | `references/guides/manifest-by-task--stock-from-the-inventory-add-on.md` | Stock from the Inventory add-on | 2189 |
 | `references/guides/manifest-by-task--discounts-codes-and-gift-cards-from-the-offers-add-on.md` | Discounts, codes and gift cards from the Offers add-on | 2174 |
@@ -29,11 +31,12 @@
 | `references/guides/manifest-by-task--things-a-manifest-cannot-do.md` | Things a manifest cannot do | 1146 |
 | `references/guides/sample-data--overview.md` | Sample data | 414 |
 | `references/guides/sample-data--adding-it.md` | Adding it | 4035 |
+| `references/guides/sample-data--rows-that-name-each-other.md` | Rows that name each other | 521 |
 | `references/guides/sample-data--sample-times-that-follow-the-calendar.md` | Sample times that follow the calendar | 2543 |
 | `references/guides/sample-data--rows-for-an-add-on-the-app-names.md` | Rows for an add-on the app names | 6385 |
 | `references/guides/sample-data--sample-people.md` | Sample people | 1893 |
-| `references/guides/sample-data--while-it-is-loaded.md` | While it is loaded | 664 |
-| `references/guides/sample-data--removing-it.md` | Removing it | 4557 |
+| `references/guides/sample-data--while-it-is-loaded.md` | While it is loaded | 1142 |
+| `references/guides/sample-data--removing-it.md` | Removing it | 5223 |
 | `references/guides/sample-data--on-uninstall.md` | On uninstall | 453 |
 | `references/guides/roles-and-staff-access--overview.md` | App roles and staff access | 346 |
 | `references/guides/roles-and-staff-access--who-may-open-an-app-s-staff-screens.md` | Who may open an app's staff screens | 848 |
@@ -41,7 +44,7 @@
 | `references/guides/roles-and-staff-access--personal-data.md` | Personal data | 1375 |
 | `references/guides/roles-and-staff-access--edits-limited-to-some-columns.md` | Edits limited to some columns | 2384 |
 | `references/guides/roles-and-staff-access--reads-limited-to-some-columns.md` | Reads limited to some columns | 2210 |
-| `references/guides/roles-and-staff-access--people-who-only-use-the-app.md` | People who only use the app | 5829 |
+| `references/guides/roles-and-staff-access--people-who-only-use-the-app.md` | People who only use the app | 6391 |
 | `references/guides/roles-and-staff-access--someone-without-access.md` | Someone without access | 902 |
 | `references/guides/roles-and-staff-access--signing-in-on-the-app-s-own-address.md` | Signing in on the app's own address | 1753 |
 | `references/guides/settings--overview.md` | An app's settings page | 1310 |
@@ -82,9 +85,5 @@
 | `references/guides/booking-rules--holds.md` | Holds | 3868 |
 | `references/guides/booking-rules--locks-and-busy-writers.md` | Locks and busy writers | 2545 |
 | `references/guides/booking-rules--what-a-guest-can-ask.md` | What a guest can ask | 5734 |
-| `references/guides/booking-rules--when-a-limit-refuses-a-write.md` | When a limit refuses a write | 1929 |
-| `references/guides/timed-moves--overview.md` | Timed moves on the venue's clock | 853 |
-| `references/guides/timed-moves--a-timed-move.md` | A timed move | 1877 |
-| `references/guides/timed-moves--moments.md` | Moments | 3425 |
 
 More: `references/guides/INDEX-2.md`

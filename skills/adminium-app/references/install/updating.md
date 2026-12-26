@@ -33,13 +33,22 @@ first if it has to, then checks the tables again:
   longer declares is revoked.
 - **Endpoints that would show visitors more are shown first.** When the new version changes a
   public endpoint the app's key already uses so that visitors would see or do more (a new column,
-  a new method, a filter loosened), whether that key is the app's guest key or a shared link's own
-  key, the check lists each one on the **Shows visitors more** card,
-  the app's own and those of an add-on it updates or serves, and **Update** waits until you tick
-  **Allow it**. Only someone who may manage API keys can allow it. Through the API, send
+  a column they could not fill before, a new method, a filter loosened, a check, a limit or a sign-in
+  dropped, and anything else that is not known to be narrower), whether that key is the
+  app's guest key or a shared link's own key, the check says so on the **Lets visitors see or do
+  more** card, in one sentence for each table (“In “orders”, visitors could also fill in legal
+  version”), for the app's own endpoints and those of an add-on it updates or serves. **Update**
+  waits until you tick **Allow it**. Only someone who may manage API keys can allow it. Through the API, send
   `"publicWider": true` with the update; without it the update is refused with `PUBLIC_WIDER` and
   nothing runs. Each widening is written to the audit log (`public-endpoint.widen`). An endpoint
   the new version narrows, or does not change, is saved without a question.
+- **Roles that lose an add-on's table are shown first.** When the update brings a newer add-on that keeps a table
+  from every role not naming it, the check lists the table, the roles in use that reach it today and what each loses.
+  A version that no longer keeps such a table is listed too, with the roles that reach it from then on. So is a version
+  that shows who changed a row to fewer roles, or to more. Pressing
+  **Update** goes on. Through the API, send the check's `tablesClosedMark` as `tablesClosed` with the update; without
+  it, or once the list is another (a newer version, a role given to somebody since), the update is refused with
+  `TABLES_CLOSED` and nothing runs.
 - **Roles that get more of an add-on's tables are shown first.** When the new version's roles
   would read or change more of an add-on's tables than the running version's (a new action, a new
   column, or every column where before it was some), the check lists what is new, and pressing
