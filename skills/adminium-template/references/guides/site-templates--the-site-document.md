@@ -13,8 +13,16 @@ description and its sections), its theme, and its words.
 - **Every text is a word key**, its words under `words.<language>`. A language counts only when it
   has every word; one that misses words is not offered.
 - **Every link is typed**, and every picture is a picture spot's id, never an address.
+- **A link can be a logo.** `logo: { src, dark }` on a `link` draws a picture spot in place of its
+  words, and `dark` (optional) where the page is dark. It stands two lines of the link's text size
+  high, and the link's words stay its name for people who can't see it.
 - **Every node has an `id`**, and may carry a `name`, a `motion` and a `style` with `tablet` and
   `phone` overrides, all from closed lists.
+- **Photographs can carry a page.** A picture whose style says `layer: behind` fills its section or
+  stack behind the words, and that section's `shade` darkens it so they stay readable. A section
+  with `content: full` runs from edge to edge, `split` gives a grid two unequal columns, `ratio`
+  shapes a picture (`photo`, `portrait`, `panorama`, or `fill` for the height of its row) and
+  `focus` says which part of it stays in view.
 - **The theme is tokens**: colours as `#rrggbb`, corners, shadows, density and text scale from
   closed lists, and faces from its own list. No value of it is CSS.
 
