@@ -12,18 +12,18 @@
 | `references/manifest/capabilities.md` | Capabilities | 928 |
 | `references/manifest/requiredschema.md` | requiredSchema | 720 |
 | `references/manifest/requiredschema--table-names-and-prefixed.md` | requiredSchema — Table names and `prefixed` | 1246 |
-| `references/manifest/requiredschema--what-the-plan-does-with-each-table.md` | requiredSchema — What the plan does with each table | 3104 |
+| `references/manifest/requiredschema--what-the-plan-does-with-each-table.md` | requiredSchema — What the plan does with each table | 3994 |
 | `references/manifest/requiredschema--tables.md` | requiredSchema — Tables | 7222 |
-| `references/manifest/requiredschema--columns.md` | requiredSchema — Columns | 7529 |
+| `references/manifest/requiredschema--columns.md` | requiredSchema — Columns | 7819 |
 | `references/manifest/requiredschema--columns-2.md` | requiredSchema — Columns (part 2) | 3978 |
-| `references/manifest/requiredschema--column-rules.md` | requiredSchema — Column rules | 7662 |
+| `references/manifest/requiredschema--column-rules.md` | requiredSchema — Column rules | 7837 |
 | `references/manifest/requiredschema--column-rules-2.md` | requiredSchema — Column rules (part 2) | 6534 |
 | `references/manifest/requiredschema--column-rules-3.md` | requiredSchema — Column rules (part 3) | 7247 |
 | `references/manifest/requiredschema--column-rules-4.md` | requiredSchema — Column rules (part 4) | 7294 |
-| `references/manifest/requiredschema--column-rules-5.md` | requiredSchema — Column rules (part 5) | 7771 |
-| `references/manifest/requiredschema--column-rules-6.md` | requiredSchema — Column rules (part 6) | 6535 |
-| `references/manifest/requiredschema--column-rules-7.md` | requiredSchema — Column rules (part 7) | 7685 |
-| `references/manifest/requiredschema--column-rules-8.md` | requiredSchema — Column rules (part 8) | 6934 |
+| `references/manifest/requiredschema--column-rules-5.md` | requiredSchema — Column rules (part 5) | 7817 |
+| `references/manifest/requiredschema--column-rules-6.md` | requiredSchema — Column rules (part 6) | 7824 |
+| `references/manifest/requiredschema--column-rules-7.md` | requiredSchema — Column rules (part 7) | 7486 |
+| `references/manifest/requiredschema--column-rules-8.md` | requiredSchema — Column rules (part 8) | 7705 |
 | `references/manifest/requiredschema--column-rules-9.md` | requiredSchema — Column rules (part 9) | 7720 |
 | `references/manifest/requiredschema--column-rules-10.md` | requiredSchema — Column rules (part 10) | 7231 |
 | `references/manifest/requiredschema--column-rules-11.md` | requiredSchema — Column rules (part 11) | 7718 |
@@ -42,9 +42,9 @@
 | `references/manifest/requiredschema--states.md` | requiredSchema — States | 7754 |
 | `references/manifest/requiredschema--states-2.md` | requiredSchema — States (part 2) | 7486 |
 | `references/manifest/requiredschema--states-3.md` | requiredSchema — States (part 3) | 7516 |
-| `references/manifest/requiredschema--states-4.md` | requiredSchema — States (part 4) | 7833 |
-| `references/manifest/requiredschema--states-5.md` | requiredSchema — States (part 5) | 7729 |
-| `references/manifest/requiredschema--states-6.md` | requiredSchema — States (part 6) | 2076 |
+| `references/manifest/requiredschema--states-4.md` | requiredSchema — States (part 4) | 7708 |
+| `references/manifest/requiredschema--states-5.md` | requiredSchema — States (part 5) | 7717 |
+| `references/manifest/requiredschema--states-6.md` | requiredSchema — States (part 6) | 2498 |
 | `references/manifest/requiredschema--buttons-on-a-record.md` | requiredSchema — Buttons on a record | 3020 |
 | `references/manifest/requiredschema--a-place-booked-by-what-a-person-holds.md` | requiredSchema — A place booked by what a person holds | 7638 |
 | `references/manifest/requiredschema--a-place-booked-by-what-a-person-holds-2.md` | requiredSchema — A place booked by what a person holds (part 2) | 7207 |
