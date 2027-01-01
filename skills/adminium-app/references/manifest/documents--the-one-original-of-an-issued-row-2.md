@@ -28,11 +28,38 @@ A link that is kept without an address opens it as long as it has the code the r
 - `"copy": true` on the render call draws the row as it stands today beside the original, for the office
   and for the person the original belongs to. Without an original it changes nothing.
 - An answer carries `original` (`{ "format", "profile", "madeAt" }`, or `null`) and `copy`.
+- **The XML as a file** (needs 0.4.33). An add-on whose kind says `"data": ["xml"]` can hand over an e-invoice's
+  XML beside the PDF of an original. It is kept with it, as long and as safely. An answer then says
+  `"hasXml": true`, and `?format=xml` on the document's `content` address gives the file, always as a
+  download: `/api/v1/documents/<id>/content?format=xml` for the office,
+  `client.documents.contentUrl(id, 'xml')` on a customer's page. Adminium shows a button for it on the record. An
+  email that carries the document carries the PDF and the XML, or the one of them the add-on chose for
+  this customer. A copy has no XML, and neither has a document that is no original. An original made before
+  Adminium 0.4.33 has none either, and gets none later: it stays the file that went out.
+- A PDF or a page an add-on draws may have 25 MB, an XML 10 MB. A document has at most 5,000 lines, which
+  come to a few megabytes as a PDF and to about six as an XML. For a larger file nothing is kept, and the
+  document fails with `TOO_LARGE`.
 - When the add-on holds it back (the customer has no address, say), nothing is handed out: the call
   answers `422` `DOCUMENT_NOT_DRAWN` in the caller's language with the `reasons`, the email that was to
   carry it fails with the same words, and the owners get a notice when nobody of the staff was asking.
   `POST /api/v1/apps/<key>/documents/check` with `{ "kind", "ref", "pk" }` asks for those `reasons`
-  beforehand, also on a draft, and draws nothing. The row stays issued. Once the missing detail is filled
+  beforehand, also on a draft, and draws nothing. The answer also has `hints` (needs 0.4.33), of the same form:
+  they hold nothing back and are worth showing to whoever is about to issue it, such as a customer's name in
+  letters the PDF does not have.
+  For a row that is not saved yet, send its `values` in place of `pk`, and the rows below it as `children`, both as a
+  create takes them (needs 0.4.33). Adminium tries the save with the caller's own rights, asks the add-on about the row
+  as the save would leave it, and takes all of it back: nothing is stored, no number is used, no rule or hook runs.
+  Whoever may not create the row gets the same `403`, and what a create refuses is refused here with the same words.
+- **Nothing is issued before its document can be made** (needs 0.4.33). Where the add-on says `askFirst` of the kind in
+  `originals()`, it is asked while the row is being issued. If something would hold the original back, the save
+  is refused with `422` `DOCUMENT_HELD_BACK`: the message says why in the language of whoever saves, `reasons`
+  carries it in every language, the row stays a draft that can be put right, and a number
+  without gaps that this save would have given is not used. This is for a person in the
+  dashboard or in the app's staff pages, and for an API key, on a table with `states`. A payment, a customer, an
+  automation or an import issues the row all the same, and the original is held back.
+- While an original is held back, the row stays issued. The empty columns that the add-on names in `fill` may be
+  filled in on the row itself, although it is locked; `held.open` on the failed document lists them. A column that has a value
+  stays locked, and once the original is made they all are. Once the missing detail is filled
   in, the original is made within the hour, or as soon as somebody asks: only what was empty when the
   row was issued is taken from the records as they are then. What was filled stays as it was; if that
   was wrong, cancel the invoice and issue another. An add-on can say what belongs together (`together` in

@@ -4,6 +4,10 @@
 
 | File | What it covers | Bytes |
 |---|---|---|
+| `references/manifest/public-access--limits-on-a-stranger-s-create.md` | Public access — Limits on a stranger's create | 4808 |
+| `references/manifest/public-access--publickeys.md` | Public access — publicKeys | 3463 |
+| `references/manifest/automations.md` | Automations | 7692 |
+| `references/manifest/automations-2.md` | Automations (part 2) | 1062 |
 | `references/manifest/automations--a-notice-in-the-reader-s-language.md` | Automations — A notice in the reader's language | 1558 |
 | `references/manifest/automations--the-lead-of-the-person-on-the-row.md` | Automations — The lead of the person on the row | 1413 |
 | `references/manifest/automations--the-people-listed-on-the-row.md` | Automations — The people listed on the row | 1966 |
@@ -44,8 +48,8 @@
 | `references/manifest/add-on-manifests--an-add-on-with-tables-of-its-own-3.md` | Add-on manifests — An add-on with tables of its own (part 3) | 838 |
 | `references/manifest/add-on-manifests--what-an-app-s-role-may-hold-of-an-add-on-s-table.md` | Add-on manifests — What an app's role may hold of an add-on's table | 4400 |
 | `references/manifest/add-on-manifests--ledgers.md` | Add-on manifests — Ledgers | 2125 |
-| `references/manifest/add-on-manifests--ledgers-2.md` | Add-on manifests — Ledgers (part 2) | 7136 |
-| `references/manifest/add-on-manifests--ledgers-3.md` | Add-on manifests — Ledgers (part 3) | 4149 |
+| `references/manifest/add-on-manifests--ledgers-2.md` | Add-on manifests — Ledgers (part 2) | 7638 |
+| `references/manifest/add-on-manifests--ledgers-3.md` | Add-on manifests — Ledgers (part 3) | 4743 |
 | `references/manifest/add-on-manifests--the-price-question.md` | Add-on manifests — The price question | 3548 |
 | `references/manifest/add-on-manifests--the-design-question.md` | Add-on manifests — The design question | 1816 |
 | `references/manifest/add-on-manifests--shapes.md` | Add-on manifests — Shapes | 2541 |
